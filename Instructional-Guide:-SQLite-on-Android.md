@@ -58,3 +58,10 @@ val newRowId = db.insert(FeedContract.FeedEntry.TABLE_NAME, null, values)
 
 // 4. Read Data
 val cursor = db.query(FeedContract.FeedEntry.TABLE_NAME, null, null, null, null, null, null)
+
+## Quick Tips
+Call getWritableDatabase() on a background thread
+
+Close Cursor and Database when done to avoid memory leaks
+
+Increment DATABASE_VERSION whenever you change your table structure
